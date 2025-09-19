@@ -1,0 +1,30 @@
+{
+    "success": true,
+    "data": [
+        {
+            "id": 2571,
+            "first_name": "",
+            "last_name": "",
+            "school_id": 0,
+            "team_id": 0,
+            "user_id": null,
+            "created_at": "2025-09-17T11:05:49.568Z",
+            "updated_at": "2025-09-17T11:05:49.568Z",
+            "school_name": "",
+            "team_name": ""
+        },
+        {
+            "id": 2570,
+            "first_name": "",
+            "last_name": "",
+            "school_id": 0,
+            "team_id": 0,
+            "user_id": null,
+            "created_at": "2025-09-17T11:05:49.568Z",
+            "updated_at": "2025-09-17T11:05:49.568Z",
+            "school_name": "",
+            "team_name": ""
+        }
+    ],
+    "message": "ดึงข้อมูลนักเรียนสำเร็จ"
+}

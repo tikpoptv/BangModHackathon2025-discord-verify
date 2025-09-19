@@ -1,0 +1,24 @@
+{
+  "name": "bangmodhackathon-database",
+  "version": "1.0.0",
+  "description": "Database migration and seeding scripts for Bangmod Hackathon Discord Verify",
+  "main": "migrate.js",
+  "scripts": {
+    "migrate": "node migrate.js",
+    "seed": "node seed.js",
+    "setup": "npm run migrate && npm run seed",
+    "reset": "node reset.js"
+  },
+  "dependencies": {
+    "pg": "^8.16.3",
+    "dotenv": "^17.2.2"
+  },
+  "keywords": [
+    "database",
+    "migration",
+    "postgresql",
+    "bangmodhackathon"
+  ],
+  "author": "Bangmod Hackathon Team",
+  "license": "MIT"
+}
